@@ -1,0 +1,3 @@
+# HOKUYO AUTOMATIC CO., LTD. Research and Development Dept.
+
+We are engaged in research and development of application software for robots 🤖 utilizing LiDAR (Light Detection and Ranging) technology. By leveraging high-precision distance measurement data from LiDAR sensors, we develop software that enables various functions such as autonomous navigation, obstacle detection, mapping, and localization for robots.🛰️📡 Our goal is to apply these technologies to a wide range of fields, including industrial and service robots, and to drive cutting-edge innovation in robotics. 🚗
